@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Word crossed out</title>
+  <desc id="desc">The black word Word on a white background, crossed out by a red X.</desc>
+  <rect width="512" height="512" rx="64" fill="#FFFFFF"/>
+  <text x="256" y="300" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="124" font-weight="700" text-anchor="middle">Word</text>
+  <path d="M112 112 L400 400 M400 112 L112 400" fill="none" stroke="#D62828" stroke-linecap="round" stroke-width="34"/>
+</svg>
