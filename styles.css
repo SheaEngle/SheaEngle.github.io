@@ -30,7 +30,7 @@ h1 { margin: 0; font-family: var(--serif); font-size: clamp(3.4rem, 8vw, 5.7rem)
 .contact-button:hover { color: #0b4b37; }
 .portrait-frame { margin: 0; }
 .portrait-frame img { display: block; width: 100%; height: 235px; border-radius: 2px; object-fit: cover; object-position: 51% 42%; filter: saturate(.86); }
-.crossword-download {
+.app-download {
   display: inline-flex;
   align-items: center;
   gap: 12px;
